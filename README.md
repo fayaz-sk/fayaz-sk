@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0B1220,50:123B70,100:2563EB&height=240&section=header&text=SHAIK%20FAYAZ&fontSize=56&fontColor=FFFFFF&fontAlignY=38&desc=Software%20Engineer%20%7C%20Java%20Backend%20%7C%20AI%20Developer&descSize=18&descAlignY=58&animation=fadeIn" width="100%" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0B1220,50:123B70,100:2563EB&height=240&section=header&text=SHAIK%20FAYAZ&fontSize=56&fontColor=FFFFFF&fontAlignY=38&desc=Java%20Backend%20Developer%20%7C%20AI%20Developer%20%7C%20Spring%20Boot&descSize=18&descAlignY=58&animation=fadeIn" width="100%" />
 
 <a href="https://github.com/fayaz-sk"><img src="https://img.shields.io/badge/GitHub-fayaz--sk-111827?style=for-the-badge&logo=github&logoColor=white" /></a>
 <a href="https://www.linkedin.com/in/shaik-fayaz-825638291/"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
@@ -17,17 +17,28 @@
 
 ## 👨‍💻 About Me
 
-Final-year **B.Tech Computer Science and Engineering** student at **VIT-AP University**, passionate about building scalable backend systems, full-stack applications, and AI-powered software.
-
 <table>
 <tr>
-<td>
+<td width="60%">
 
-🎓 **Education:** B.Tech – CSE, VIT-AP University<br/>
-📊 **CGPA:** 8.46<br/>
-💻 **Primary Language:** Java<br/>
-⚙️ **Backend:** Spring Boot · Spring MVC · Hibernate · Spring Data JPA<br/>
-🤖 **Interests:** Artificial Intelligence · Multi-Agent Systems · Backend Engineering
+I build **scalable Java backend systems** and **AI-powered applications**. Final-year B.Tech CSE student at **VIT-AP University**, focused on clean architecture, secure APIs, and products that solve real problems.
+
+- 🔭 Currently building multilingual AI platforms with **Spring Boot** and the **Gemini API**
+- 🧠 Exploring **Multi-Agent Systems** and **Computer Vision**
+- 🌱 Sharpening **system design** and **data structures & algorithms**
+- 🚀 Open to **internships and full-time roles** in Java backend and AI engineering
+
+</td>
+<td width="40%">
+
+| | |
+|---|---|
+| 🎓 **Degree** | B.Tech CSE |
+| 🏛️ **University** | VIT-AP |
+| 📊 **CGPA** | 8.46 / 10 |
+| 💻 **Core** | Java |
+| ⚙️ **Backend** | Spring Boot, Hibernate |
+| 🤖 **Focus** | AI, Backend |
 
 </td>
 </tr>
@@ -59,8 +70,6 @@ Final-year **B.Tech Computer Science and Engineering** student at **VIT-AP Unive
 ### 01 &nbsp;|&nbsp; UniLingo AI
 **AI-Powered Multilingual Language Intelligence Platform**
 
-Multilingual web app that helps users communicate across languages using AI.
-
 - 🌐 Automatic language detection and multilingual translation
 - 🖼️ OCR-based text extraction from images
 - 🎙️ Speech-to-text and text-to-speech
@@ -70,12 +79,12 @@ Multilingual web app that helps users communicate across languages using AI.
 <img src="https://skillicons.dev/icons?i=java,spring,html,css,js,sqlite" /><br/>
 `Spring Security` · `Thymeleaf` · `Gemini API` · `Google Translate` · `MyMemory`
 
+<a href="https://github.com/fayaz-sk/REPO-NAME"><img src="https://img.shields.io/badge/VIEW%20PROJECT-181717?style=for-the-badge&logo=github&logoColor=white" /></a>
+
 ---
 
 ### 02 &nbsp;|&nbsp; Multi-Camera Face-Based Video Summarization
 **Computer Vision & Deep Learning Application**
-
-Identifies matching faces across multiple camera videos for efficient video analysis.
 
 - 🧑 Face detection and frame extraction
 - 🎥 Cross-camera face matching
@@ -99,6 +108,8 @@ Identifies matching faces across multiple camera videos for efficient video anal
 
 <img src="https://skillicons.dev/icons?i=java,mysql,html,css,js" /><br/>
 `JDBC` · `MySQL` · `HTML` · `CSS` · `JavaScript`
+
+<a href="https://github.com/fayaz-sk/REPO-NAME"><img src="https://img.shields.io/badge/VIEW%20PROJECT-181717?style=for-the-badge&logo=github&logoColor=white" /></a>
 
 ---
 
