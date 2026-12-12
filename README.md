@@ -1,107 +1,115 @@
-# Professional-developer-profile-and-engineering-portfolio
-Final-year Computer Science student | Java Developer | Spring Boot | Full-Stack &amp; AI Projects
-# Shaik Fayaz
+&#x20;\<!-- README.md -->
 
-### Software Engineer | Java Backend Development | AI & Intelligent Applications
+\<div align="center">
 
-\<p align="left">
-&#x20; \<a href="[https://github.com/fayaz-sk](https://github.com/fayaz-sk)">
-&#x20;   \<img src="[https://img.shields.io/badge/GitHub-fayaz--sk-181717?style=for-the-badge&logo=github](https://img.shields.io/badge/GitHub-fayaz--sk-181717?style=for-the-badge\&logo=github)" />
-&#x20; \</a>
-&#x20; \<img src="[https://img.shields.io/badge/Java-Backend_Development-007396?style=for-the-badge&logo=openjdk&logoColor=white](https://img.shields.io/badge/Java-Backend_Development-007396?style=for-the-badge\&logo=openjdk\&logoColor=white)" />
-&#x20; \<img src="[https://img.shields.io/badge/Spring_Boot-Development-6DB33F?style=for-the-badge&logo=springboot&logoColor=white](https://img.shields.io/badge/Spring_Boot-Development-6DB33F?style=for-the-badge\&logo=springboot\&logoColor=white)" />
-&#x20; \<img src="[https://img.shields.io/badge/AI-Applications-2563EB?style=for-the-badge&logo=googlecloud&logoColor=white](https://img.shields.io/badge/AI-Applications-2563EB?style=for-the-badge\&logo=googlecloud\&logoColor=white)" />
-\</p>
+\<img src="[https://capsule-render.vercel.app/api?type=waving&color=0:0B1220,50:123B70,100:2563EB&height=220&section=header&text=SHAIK%20FAYAZ&fontSize=48&fontColor=FFFFFF&fontAlignY=38&desc=Software%20Engineer%20%7C%20Java%20Backend%20%7C%20AI%20Developer&descSize=16&descAlignY=58&animation=fadeIn](https://capsule-render.vercel.app/api?type=waving\&color=0:0B1220,50:123B70,100:2563EB\&height=220\&section=header\&text=SHAIK%20FAYAZ\&fontSize=48\&fontColor=FFFFFF\&fontAlignY=38\&desc=Software%20Engineer%20%7C%20Java%20Backend%20%7C%20AI%20Developer\&descSize=16\&descAlignY=58\&animation=fadeIn)" width="100%" />
 
----
+\<a href="[https://github.com/fayaz-sk](https://github.com/fayaz-sk)">
+&#x20; \<img src="[https://img.shields.io/badge/GitHub-fayaz--sk-111827?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GitHub-fayaz--sk-111827?style=for-the-badge\&logo=github\&logoColor=white)" />
+\</a>
+\<a href="[https://www.linkedin.com/in/shaik-fayaz-825638291/](https://www.linkedin.com/in/shaik-fayaz-825638291/)">
+&#x20; \<img src="[https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge\&logo=linkedin\&logoColor=white)" />
+\</a>
+\<a href="mailto\:fayazsk9993\@gmail.com">
+&#x20; \<img src="[https://img.shields.io/badge/Email-Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white](https://img.shields.io/badge/Email-Contact-EA4335?style=for-the-badge\&logo=gmail\&logoColor=white)" />
+\</a>
 
-## PROFILE
+\<img src="[https://komarev.com/ghpvc/?username=fayaz-sk&style=for-the-badge&color=2563EB&label=PROFILE+VIEWS](https://komarev.com/ghpvc/?username=fayaz-sk\&style=for-the-badge\&color=2563EB\&label=PROFILE+VIEWS)" />
 
-Final-year B.Tech Computer Science and Engineering student at **VIT-AP University**, focused on Java backend engineering, full-stack application development and AI-powered software solutions.
-
-Interested in designing reliable backend architectures, developing intelligent applications, integrating external APIs and solving real-world engineering problems.
-
-- **Education:** B.Tech – Computer Science and Engineering
-- **University:** VIT-AP University
-- **CGPA:** 8.46
-- **Primary Language:** Java
-- **Backend Focus:** Spring Boot, Spring MVC, Hibernate
-- **Interests:** Artificial Intelligence, Backend Engineering, Multi-Agent Systems
-
-## TECHNICAL EXPERTISE
-
-**Programming Languages**
-
-
-\
-
-
-**Backend Engineering**
-
-
-
-
-\
-
-
-**Frontend Development**
-
-
-
-\
-
-
-**Databases**
-
-
-\
-
-
-**AI, Libraries & Developer Tools**
-
-
-
-
-\
-
-
-Additional libraries: Chart.js, Apache PDFBox, Apache POI, DeepLearning4j.
+\</div>
 
 ---
 
-## FEATURED ENGINEERING PROJECTS
+\<div align="center">
 
-### 01. UniLingo AI
+### 👨‍💻 ABOUT ME
+
+\<img src="[https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&pause=1000&color=38BDF8&center=true&vCenter=true&width=650&lines=Java+Backend+Developer;Spring+Boot+%26+Full-Stack+Developer;AI-Powered+Application+Builder;Always+Learning+%7C+Always+Building](https://readme-typing-svg.demolab.com?font=Fira+Code\&weight=500\&size=20\&pause=1000\&color=38BDF8\&center=true\&vCenter=true\&width=650\&lines=Java+Backend+Developer;Spring+Boot+%26+Full-Stack+Developer;AI-Powered+Application+Builder;Always+Learning+%7C+Always+Building)" />
+
+\</div>
+
+I'm a final-year **B.Tech Computer Science and Engineering student at VIT-AP University**, passionate about building scalable backend systems, full-stack applications, and AI-powered software solutions.
+
+- 🎓 **Education:** B.Tech – Computer Science and Engineering
+- 🏛️ **University:** VIT-AP University
+- 📊 **CGPA:** 8.46
+- 💻 **Primary Language:** Java
+- ⚙️ **Backend:** Spring Boot, Spring MVC, Hibernate, Spring Data JPA
+- 🤖 **Interests:** Artificial Intelligence, Multi-Agent Systems, Backend Engineering
+
+---
+
+## 🛠️ TECHNICAL SKILLS
+
+### Programming Languages
+
+\<div align="left">
+\<img src="[https://skillicons.dev/icons?i=java,js](https://skillicons.dev/icons?i=java,js)" />
+\</div>
+
+### Backend Development
+
+\<div align="left">
+\<img src="[https://skillicons.dev/icons?i=spring,maven](https://skillicons.dev/icons?i=spring,maven)" />
+\</div>
+
+`Spring Boot` · `Spring MVC` · `Spring Data JPA` · `Hibernate` · `Spring Security` · `JDBC`
+
+### Frontend Development
+
+\<div align="left">
+\<img src="[https://skillicons.dev/icons?i=html,css,js](https://skillicons.dev/icons?i=html,css,js)" />
+\</div>
+
+`Thymeleaf` · `Fetch API` · `Responsive Web Design`
+
+### Databases
+
+\<div align="left">
+\<img src="[https://skillicons.dev/icons?i=mysql,sqlite](https://skillicons.dev/icons?i=mysql,sqlite)" />
+\</div>
+
+### AI, Libraries & Tools
+
+\<div align="left">
+\<img src="[https://skillicons.dev/icons?i=opencv,git,github,vscode,idea](https://skillicons.dev/icons?i=opencv,git,github,vscode,idea)" />
+\</div>
+
+`Gemini API` · `Google Translate API` · `MyMemory API` · `Chart.js` · `Apache PDFBox` · `Apache POI` · `DeepLearning4j`
+
+---
+
+## 🚀 FEATURED PROJECTS
+
+### 01 | UniLingo AI
 
 **AI-Powered Multilingual Language Intelligence Platform**
 
-A multilingual web application designed to simplify communication through AI-powered language processing.
+A multilingual web application that helps users communicate across languages using AI-powered language processing.
 
-**Core Features**
+**Key Features**
 
-- Automatic language detection.
-- Multilingual text translation.
-- Optical Character Recognition (OCR).
+- Automatic language detection and multilingual translation.
+- OCR-based text extraction from images.
 - Speech-to-text and text-to-speech.
 - AI-powered grammar checking and dictionary assistance.
-- User authentication and session management.
+- Secure authentication and session management.
 
-**Engineering Implementation**
+**Technology Stack**
 
-- Developed backend functionality using Java and Spring Boot.
-- Integrated Google Translate, MyMemory and Gemini API.
-- Implemented authentication using Spring Security and BCrypt.
-- Built responsive interfaces using Thymeleaf, HTML, CSS and JavaScript.
+\<img src="[https://skillicons.dev/icons?i=java,spring,html,css,js,sqlite](https://skillicons.dev/icons?i=java,spring,html,css,js,sqlite)" />
 
-**Technology Stack:** Java | Spring Boot | Spring Security | Thymeleaf | SQLite | Gemini API
+`Spring Security` · `Thymeleaf` · `Gemini API` · `Google Translate` · `MyMemory`
 
-### 02. Multi-Camera Face-Based Video Summarization
+---
+
+### 02 | Multi-Camera Face-Based Video Summarization
 
 **Computer Vision & Deep Learning Application**
 
 An application designed to identify matching faces across multiple camera videos and support efficient video analysis.
 
-**Core Features**
+**Key Features**
 
 - Face detection and frame extraction.
 - Cross-camera face matching.
@@ -109,55 +117,92 @@ An application designed to identify matching faces across multiple camera videos
 - Similarity analysis and clustering.
 - Video analysis and visualization.
 
-**Engineering Implementation**
+**Technology Stack**
 
-- Used OpenCV for computer vision operations.
-- Applied VGG16 for feature extraction.
-- Used Tanimoto similarity and Fuzzy C-Means clustering.
-- Integrated visualization using JFreeChart.
+\<img src="[https://skillicons.dev/icons?i=java,opencv](https://skillicons.dev/icons?i=java,opencv)" />
 
-**Technology Stack:** Java | OpenCV | VGG16 | DeepLearning4j | JFreeChart
+`VGG16` · `DeepLearning4j` · `Tanimoto Similarity` · `Fuzzy C-Means` · `JFreeChart`
 
-**Repository:** [Multi-Camera Face Video Summarization](https://github.com/fayaz-sk/multi-camera-face-video-summarization)
+\<a href="[https://github.com/fayaz-sk/multi-camera-face-video-summarization](https://github.com/fayaz-sk/multi-camera-face-video-summarization)">
+&#x20; \<img src="[https://img.shields.io/badge/VIEW%20PROJECT-181717?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/VIEW%20PROJECT-181717?style=for-the-badge\&logo=github\&logoColor=white)" />
+\</a>
 
-### 03. Online Voting System
+---
+
+### 03 | Online Voting System
 
 **Database-Driven Web Application**
 
 A web application designed to support electronic voting workflows.
 
-**Core Features**
+**Key Features**
 
 - Voter registration.
-- User authentication.
+- Secure user login.
 - Voting functionality.
 - Database connectivity and management.
 
-**Technology Stack:** Java | JDBC | MySQL | HTML | CSS | JavaScript
+**Technology Stack**
+
+\<img src="[https://skillicons.dev/icons?i=java,mysql,html,css,js](https://skillicons.dev/icons?i=java,mysql,html,css,js)" />
+
+`JDBC` · `MySQL` · `HTML` · `CSS` · `JavaScript`
 
 ---
 
-## CODING & DEVELOPMENT STATISTICS
+## 📊 GITHUB STATISTICS
 
-### LeetCode
+\<div align="center">
 
-\<p align="center">   \<a href="[https://leetcode.com/u/YOUR_LEETCODE_USERNAME/](https://leetcode.com/u/YOUR_LEETCODE_USERNAME/)">     \<img src="[https://leetcard.jacoblin.cool/YOUR_LEETCODE_USERNAME?theme=dark&font=Baloo&ext=heatmap](https://leetcard.jacoblin.cool/YOUR_LEETCODE_USERNAME?theme=dark\&font=Baloo\&ext=heatmap)" alt="LeetCode Statistics" />   \</a> \</p>
+\<img height="170" src="[https://github-readme-stats.vercel.app/api?username=fayaz-sk&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github](https://github-readme-stats.vercel.app/api?username=fayaz-sk\&show_icons=true\&theme=tokyonight\&hide_border=true\&rank_icon=github)" />
 
-### GitHub Statistics
+\<img height="170" src="[https://github-readme-stats.vercel.app/api/top-langs/?username=fayaz-sk&layout=compact&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api/top-langs/?username=fayaz-sk\&layout=compact\&theme=tokyonight\&hide_border=true)" />
 
-\<p align="center">   \<img height="165" src="[https://github-readme-stats.vercel.app/api?username=fayaz-sk&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github](https://github-readme-stats.vercel.app/api?username=fayaz-sk\&show_icons=true\&theme=tokyonight\&hide_border=true\&rank_icon=github)" alt="GitHub Statistics" />   \<img height="165" src="[https://github-readme-stats.vercel.app/api/top-langs/?username=fayaz-sk&layout=compact&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api/top-langs/?username=fayaz-sk\&layout=compact\&theme=tokyonight\&hide_border=true)" alt="Most Used Languages" /> \</p>
+\<br/>
 
-### Contribution Streak
+\<img src="[https://streak-stats.demolab.com?user=fayaz-sk&theme=tokyonight&hide_border=true](https://streak-stats.demolab.com?user=fayaz-sk\&theme=tokyonight\&hide_border=true)" />
 
-\<p align="center">   \<img src="[https://streak-stats.demolab.com?user=fayaz-sk&theme=tokyonight&hide_border=true](https://streak-stats.demolab.com?user=fayaz-sk\&theme=tokyonight\&hide_border=true)" alt="GitHub Contribution Streak" /> \</p>
-
-### Contribution Activity
-
-\<p align="center">   \<img src="[https://github-readme-activity-graph.vercel.app/graph?username=fayaz-sk&theme=tokyo-night&hide_border=true](https://github-readme-activity-graph.vercel.app/graph?username=fayaz-sk\&theme=tokyo-night\&hide_border=true)" alt="GitHub Contribution Activity" /> \</p>
+\</div>
 
 ---
 
-## CERTIFICATIONS & PROFESSIONAL DEVELOPMENT
+## 📈 CONTRIBUTION ACTIVITY
+
+\<div align="center">
+
+\<img src="[https://github-readme-activity-graph.vercel.app/graph?username=fayaz-sk&theme=tokyo-night&hide_border=true&area=true](https://github-readme-activity-graph.vercel.app/graph?username=fayaz-sk\&theme=tokyo-night\&hide_border=true\&area=true)" width="100%" />
+
+\</div>
+
+---
+
+## 🧩 LEETCODE JOURNEY
+
+\<div align="center">
+
+\<a href="[https://leetcode.com/](https://leetcode.com/)">
+&#x20; \<img src="[https://img.shields.io/badge/LeetCode-Problem%20Solving-FFA116?style=for-the-badge&logo=leetcode&logoColor=black](https://img.shields.io/badge/LeetCode-Problem%20Solving-FFA116?style=for-the-badge\&logo=leetcode\&logoColor=black)" />
+\</a>
+
+\<!-- Replace YOUR_LEETCODE_USERNAME with your actual LeetCode username -->
+
+\<img src="[https://leetcard.jacoblin.cool/YOUR_LEETCODE_USERNAME?theme=dark&font=Baloo&ext=heatmap](https://leetcard.jacoblin.cool/YOUR_LEETCODE_USERNAME?theme=dark\&font=Baloo\&ext=heatmap)" alt="LeetCode Statistics" />
+
+\</div>
+
+---
+
+## 🏆 CERTIFICATIONS & LEARNING
+
+\<div align="left">
+
+\<img src="[https://img.shields.io/badge/AWS-Cloud%20Practitioner-FF9900?style=flat-square&logo=amazonaws&logoColor=white](https://img.shields.io/badge/AWS-Cloud%20Practitioner-FF9900?style=flat-square\&logo=amazonaws\&logoColor=white)" />
+\<img src="[https://img.shields.io/badge/AWS-Solutions%20Architect-FF9900?style=flat-square&logo=amazonaws&logoColor=white](https://img.shields.io/badge/AWS-Solutions%20Architect-FF9900?style=flat-square\&logo=amazonaws\&logoColor=white)" />
+\<img src="[https://img.shields.io/badge/IBM-Machine%20Learning-052FAD?style=flat-square&logo=ibm&logoColor=white](https://img.shields.io/badge/IBM-Machine%20Learning-052FAD?style=flat-square\&logo=ibm\&logoColor=white)" />
+\<img src="[https://img.shields.io/badge/HP%20LIFE-Critical%20Thinking-0096D6?style=flat-square](https://img.shields.io/badge/HP%20LIFE-Critical%20Thinking-0096D6?style=flat-square)" />
+\<img src="[https://img.shields.io/badge-Generative%20AI-Advanced-7B61FF?style=flat-square](https://img.shields.io/badge-Generative%20AI-Advanced-7B61FF?style=flat-square)" />
+
+\</div>
 
 - AWS Cloud Practitioner
 - AWS Solutions Architect
@@ -167,28 +212,27 @@ A web application designed to support electronic voting workflows.
 
 ---
 
-## EDUCATION
+## 🤝 CONNECT WITH ME
 
-**VIT-AP University**
+\<div align="center">
 
-Bachelor of Technology – Computer Science and Engineering
+\<a href="[https://github.com/fayaz-sk](https://github.com/fayaz-sk)">   \<img src="[https://img.shields.io/badge/GitHub-fayaz--sk-181717?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GitHub-fayaz--sk-181717?style=for-the-badge\&logo=github\&logoColor=white)" /> \</a>
 
-CGPA: **8.46**
+\<a href="[https://www.linkedin.com/in/shaik-fayaz-825638291/](https://www.linkedin.com/in/shaik-fayaz-825638291/)">
+&#x20; \<img src="[https://img.shields.io/badge/LinkedIn-Shaik%20Fayaz-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white](https://img.shields.io/badge/LinkedIn-Shaik%20Fayaz-0A66C2?style=for-the-badge\&logo=linkedin\&logoColor=white)" />
+\</a>
 
----
+\<a href="mailto\:fayazsk9993\@gmail.com">
+&#x20; \<img src="[https://img.shields.io/badge/Gmail-fayazsk9993-EA4335?style=for-the-badge&logo=gmail&logoColor=white](https://img.shields.io/badge/Gmail-fayazsk9993-EA4335?style=for-the-badge\&logo=gmail\&logoColor=white)" />
+\</a>
 
-## CONNECT & COLLABORATE
+\</div>
 
-\<p align="left">   \<a href="[https://github.com/fayaz-sk](https://github.com/fayaz-sk)">     \<img src="[https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GitHub-181717?style=for-the-badge\&logo=github\&logoColor=white)" />   \</a>   \<a href="[https://www.linkedin.com/in/shaik-fayaz-825638291/](https://www.linkedin.com/in/shaik-fayaz-825638291/)">     \<img src="[https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge\&logo=linkedin\&logoColor=white)" />   \</a>   \<a href="[https://leetcode.com/u/YOUR_LEETCODE_USERNAME/](https://leetcode.com/u/YOUR_LEETCODE_USERNAME/)">     \<img src="[https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black](https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge\&logo=leetcode\&logoColor=black)" />   \</a>   \<a href="mailto\:fayazsk9993\@gmail.com">     \<img src="[https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white](https://img.shields.io/badge/Email-D14836?style=for-the-badge\&logo=gmail\&logoColor=white)" />   \</a> \</p>
+\<div align="center">
 
-**Email:** [fayazsk9993@gmail.com](mailto\:fayazsk9993@gmail.com)
+### 💡 "Building solutions. Learning continuously. Engineering the future."
 
-**LinkedIn:** [Shaik Fayaz](https://www.linkedin.com/in/shaik-fayaz-825638291/)
+\<img src="[https://capsule-render.vercel.app/api?type=waving&color=0:2563EB,50:123B70,100:0B1220&height=110&section=footer](https://capsule-render.vercel.app/api?type=waving\&color=0:2563EB,50:123B70,100:0B1220\&height=110\&section=footer)" width="100%" />
 
-**GitHub:** [fayaz-sk](https://github.com/fayaz-sk)
+\</div>
 
----
-
-\<p align="center">
-&#x20; \<i>Building meaningful software through engineering, continuous learning and innovation.\</i>
-\</p>
