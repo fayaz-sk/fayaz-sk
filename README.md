@@ -1,15 +1,16 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=venom&color=0:0F172A,50:1E1B4B,100:6D28D9&height=260&section=header&text=Shaik%20Fayaz&fontSize=60&fontColor=FFFFFF&fontAlignY=40&desc=Java%20Backend%20%C2%B7%20AI%20Developer%20%C2%B7%20Spring%20Boot&descSize=18&descAlignY=62&animation=twinkling" width="100%" />
+<img src="https://capsule-render.vercel.app/api?type=shark&color=0:020617,50:0F766E,100:2DD4BF&height=250&section=header&text=Shaik%20Fayaz&fontSize=58&fontColor=FFFFFF&fontAlignY=36&desc=Java%20Backend%20%C2%B7%20AI%20Developer%20%C2%B7%20Problem%20Solver&descSize=18&descAlignY=58&animation=fadeIn" width="100%" />
 
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=22&duration=2800&pause=900&color=A78BFA&center=true&vCenter=true&width=720&height=50&lines=%3E+building+scalable+backend+systems;%3E+shipping+AI-powered+applications;%3E+Spring+Boot+%7C+Java+%7C+Gemini+API;%3E+open+to+internships+%26+full-time+roles" alt="Typing SVG" />
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=22&duration=2800&pause=900&color=2DD4BF&center=true&vCenter=true&width=720&height=50&lines=%24+building+scalable+backend+systems;%24+shipping+AI-powered+applications;%24+solving+problems+on+LeetCode;%24+open+to+internships+%26+full-time+roles" alt="Typing SVG" />
 
 <br/>
 
-<a href="https://github.com/fayaz-sk"><img src="https://img.shields.io/badge/GitHub-fayaz--sk-0F172A?style=flat-square&logo=github&logoColor=white" /></a>
-<a href="https://www.linkedin.com/in/shaik-fayaz-825638291/"><img src="https://img.shields.io/badge/LinkedIn-Shaik%20Fayaz-0A66C2?style=flat-square&logo=linkedin&logoColor=white" /></a>
-<a href="mailto:fayazsk9993@gmail.com"><img src="https://img.shields.io/badge/Email-fayazsk9993%40gmail.com-EA4335?style=flat-square&logo=gmail&logoColor=white" /></a>
-<img src="https://komarev.com/ghpvc/?username=fayaz-sk&style=flat-square&color=6D28D9&label=VIEWS" />
+<a href="https://github.com/fayaz-sk"><img src="https://img.shields.io/badge/GitHub-fayaz--sk-020617?style=for-the-badge&logo=github&logoColor=2DD4BF" /></a>
+<a href="https://www.linkedin.com/in/shaik-fayaz-825638291/"><img src="https://img.shields.io/badge/LinkedIn-Shaik%20Fayaz-020617?style=for-the-badge&logo=linkedin&logoColor=2DD4BF" /></a>
+<a href="https://leetcode.com/u/YOUR_LEETCODE_USERNAME/"><img src="https://img.shields.io/badge/LeetCode-Profile-020617?style=for-the-badge&logo=leetcode&logoColor=FFA116" /></a>
+<a href="mailto:fayazsk9993@gmail.com"><img src="https://img.shields.io/badge/Email-Contact-020617?style=for-the-badge&logo=gmail&logoColor=2DD4BF" /></a>
+<img src="https://komarev.com/ghpvc/?username=fayaz-sk&style=for-the-badge&color=0F766E&label=PROFILE+VIEWS" />
 
 </div>
 
@@ -89,7 +90,7 @@ I build **scalable Java backend systems** and **AI-powered applications**. Final
 
 `Java` `Spring Boot` `Spring Security` `Thymeleaf` `Gemini API` `SQLite`
 
-<a href="https://github.com/fayaz-sk/REPO-NAME"><img src="https://img.shields.io/badge/View%20Project-6D28D9?style=for-the-badge&logo=github&logoColor=white" /></a>
+<a href="https://github.com/fayaz-sk/REPO-NAME"><img src="https://img.shields.io/badge/View%20Project-0F766E?style=for-the-badge&logo=github&logoColor=white" /></a>
 
 </td>
 <td width="50%" valign="top">
@@ -104,7 +105,7 @@ I build **scalable Java backend systems** and **AI-powered applications**. Final
 
 `Java` `DeepLearning4j` `VGG16` `Tanimoto` `Fuzzy C-Means` `JFreeChart`
 
-<a href="https://github.com/fayaz-sk/multi-camera-face-video-summarization"><img src="https://img.shields.io/badge/View%20Project-6D28D9?style=for-the-badge&logo=github&logoColor=white" /></a>
+<a href="https://github.com/fayaz-sk/multi-camera-face-video-summarization"><img src="https://img.shields.io/badge/View%20Project-0F766E?style=for-the-badge&logo=github&logoColor=white" /></a>
 
 </td>
 </tr>
@@ -121,7 +122,7 @@ I build **scalable Java backend systems** and **AI-powered applications**. Final
 
 `Java` `JDBC` `MySQL` `HTML` `CSS` `JavaScript`
 
-<a href="https://github.com/fayaz-sk/REPO-NAME"><img src="https://img.shields.io/badge/View%20Project-6D28D9?style=for-the-badge&logo=github&logoColor=white" /></a>
+<a href="https://github.com/fayaz-sk/REPO-NAME"><img src="https://img.shields.io/badge/View%20Project-0F766E?style=for-the-badge&logo=github&logoColor=white" /></a>
 
 </td>
 <td width="50%" valign="top">
@@ -131,7 +132,7 @@ I build **scalable Java backend systems** and **AI-powered applications**. Final
 
 Machine learning, computer vision, and full-stack web projects.
 
-<a href="https://github.com/fayaz-sk?tab=repositories"><img src="https://img.shields.io/badge/All%20Repositories-0F172A?style=for-the-badge&logo=github&logoColor=white" /></a>
+<a href="https://github.com/fayaz-sk?tab=repositories"><img src="https://img.shields.io/badge/All%20Repositories-020617?style=for-the-badge&logo=github&logoColor=2DD4BF" /></a>
 
 </td>
 </tr>
@@ -139,16 +140,30 @@ Machine learning, computer vision, and full-stack web projects.
 
 <br/>
 
+## 🧩 LeetCode Stats
+
+<div align="center">
+
+<img src="https://leetcard.jacoblin.cool/YOUR_LEETCODE_USERNAME?theme=dark&font=Baloo&ext=heatmap" alt="LeetCode Stats" />
+
+<br/>
+
+<img height="180" src="https://leetcode-stats-six.vercel.app/api?username=YOUR_LEETCODE_USERNAME&theme=dark&font=JetBrains%20Mono" alt="LeetCode Progress" />
+
+</div>
+
+<br/>
+
 ## 📊 GitHub Analytics
 
 <div align="center">
 
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=fayaz-sk&show_icons=true&theme=radical&hide_border=true&bg_color=0F172A" />
-<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=fayaz-sk&layout=compact&theme=radical&hide_border=true&bg_color=0F172A" />
+<img height="170" src="https://github-readme-stats.vercel.app/api?username=fayaz-sk&show_icons=true&hide_border=true&bg_color=0B1220&title_color=2DD4BF&icon_color=2DD4BF&text_color=CBD5E1&rank_icon=github" />
+<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=fayaz-sk&layout=compact&hide_border=true&bg_color=0B1220&title_color=2DD4BF&text_color=CBD5E1" />
 
-<img src="https://streak-stats.demolab.com?user=fayaz-sk&theme=radical&hide_border=true&background=0F172A" />
+<img src="https://streak-stats.demolab.com?user=fayaz-sk&hide_border=true&background=0B1220&stroke=0F766E&ring=2DD4BF&fire=2DD4BF&currStreakLabel=2DD4BF&sideLabels=CBD5E1&currStreakNum=CBD5E1&sideNums=CBD5E1&dates=94A3B8" />
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=fayaz-sk&theme=react-dark&hide_border=true&area=true&bg_color=0F172A" width="100%" />
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=fayaz-sk&bg_color=0B1220&color=2DD4BF&line=0F766E&point=FFFFFF&area_color=0F766E&area=true&hide_border=true" width="100%" />
 
 </div>
 
@@ -175,6 +190,6 @@ Machine learning, computer vision, and full-stack web projects.
 <a href="https://www.linkedin.com/in/shaik-fayaz-825638291/"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
 <a href="mailto:fayazsk9993@gmail.com"><img src="https://img.shields.io/badge/Email-Say%20Hello-EA4335?style=for-the-badge&logo=gmail&logoColor=white" /></a>
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:6D28D9,50:1E1B4B,100:0F172A&height=120&section=footer" width="100%" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:2DD4BF,50:0F766E,100:020617&height=120&section=footer" width="100%" />
 
 </div>
