@@ -8,7 +8,7 @@
 
 <a href="https://github.com/fayaz-sk"><img src="https://img.shields.io/badge/GitHub-fayaz--sk-020617?style=for-the-badge&logo=github&logoColor=2DD4BF" /></a>
 <a href="https://www.linkedin.com/in/shaik-fayaz-825638291/"><img src="https://img.shields.io/badge/LinkedIn-Shaik%20Fayaz-020617?style=for-the-badge&logo=linkedin&logoColor=2DD4BF" /></a>
-<a href="https://leetcode.com/u/YOUR_LEETCODE_USERNAME/"><img src="https://img.shields.io/badge/LeetCode-Profile-020617?style=for-the-badge&logo=leetcode&logoColor=FFA116" /></a>
+<a href="https://leetcode.com/u/Fayaz_1234/"><img src="https://img.shields.io/badge/LeetCode-Profile-020617?style=for-the-badge&logo=leetcode&logoColor=FFA116" /></a>
 <a href="mailto:fayazsk9993@gmail.com"><img src="https://img.shields.io/badge/Email-Contact-020617?style=for-the-badge&logo=gmail&logoColor=2DD4BF" /></a>
 <img src="https://komarev.com/ghpvc/?username=fayaz-sk&style=for-the-badge&color=0F766E&label=PROFILE+VIEWS" />
 
@@ -144,11 +144,11 @@ Machine learning, computer vision, and full-stack web projects.
 
 <div align="center">
 
-<img src="https://leetcard.jacoblin.cool/YOUR_LEETCODE_USERNAME?theme=dark&font=Baloo&ext=heatmap" alt="LeetCode Stats" />
+<img src="https://leetcard.jacoblin.cool/Fayaz_1234?theme=dark&font=Baloo&ext=heatmap" alt="LeetCode Stats" />
 
 <br/>
 
-<img height="180" src="https://leetcode-stats-six.vercel.app/api?username=YOUR_LEETCODE_USERNAME&theme=dark&font=JetBrains%20Mono" alt="LeetCode Progress" />
+<img height="180" src="https://leetcode-stats-six.vercel.app/api?username=Fayaz_1234&theme=dark&font=JetBrains%20Mono" alt="LeetCode Progress" />
 
 </div>
 
@@ -173,11 +173,13 @@ Machine learning, computer vision, and full-stack web projects.
 
 <div align="center">
 
-![AWS Cloud Practitioner](https://img.shields.io/badge/AWS-Cloud%20Practitioner-FF9900?style=flat-square&logo=amazonaws&logoColor=white)
-![AWS Solutions Architect](https://img.shields.io/badge/AWS-Solutions%20Architect-FF9900?style=flat-square&logo=amazonaws&logoColor=white)
-![IBM ML](https://img.shields.io/badge/IBM-Machine%20Learning%20with%20Python-052FAD?style=flat-square&logo=ibm&logoColor=white)
-![HP LIFE](https://img.shields.io/badge/HP%20LIFE-Critical%20Thinking%20in%20the%20AI%20Era-0096D6?style=flat-square&logo=hp&logoColor=white)
-![Generative AI](https://img.shields.io/badge/Advanced-Generative%20AI-7B61FF?style=flat-square&logo=openai&logoColor=white)
+<a href="https://www.credly.com/badges/0bbbcb92-6661-4fc4-a235-ceb47901996d/public_url"><img src="https://img.shields.io/badge/AWS-Cloud%20Practitioner-FF9900?style=for-the-badge&logo=amazonaws&logoColor=white" /></a>
+<a href="https://www.credly.com/badges/a3f4e6db-b160-47c4-a7c0-4a3af8ffcc93/public_url"><img src="https://img.shields.io/badge/AWS-Solutions%20Architect-FF9900?style=for-the-badge&logo=amazonaws&logoColor=white" /></a>
+<a href="https://courses.ibmcep.cognitiveclass.ai/certificates/5092233416de4745b15c08fedf93ae6f"><img src="https://img.shields.io/badge/IBM-Advanced%20Generative%20AI-052FAD?style=for-the-badge&logo=ibm&logoColor=white" /></a>
+<a href="https://courses.cognitiveclass.ai/certificates/7d670a42ce4b4757b2a1870fc4e423e3"><img src="https://img.shields.io/badge/IBM-Python-052FAD?style=for-the-badge&logo=python&logoColor=white" /></a>
+<a href="https://www.life-global.org/certificate/20e7b747-0cc1-4a7c-bffd-beacd6d77294"><img src="https://img.shields.io/badge/HP%20LIFE-Critical%20Thinking-0096D6?style=for-the-badge&logo=hp&logoColor=white" /></a>
+
+<sub>Click any badge to verify the certificate</sub>
 
 </div>
 
